@@ -477,16 +477,16 @@
         },
         {
             "name": "kelvinmo/simplejwt",
-            "version": "v1.1.4",
+            "version": "v1.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kelvinmo/simplejwt.git",
-                "reference": "6e7bae88fa9ac40150df54bc0729e9d9d43097f1"
+                "reference": "bd9abf29514b0af29905d94609cbf429eaad95c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kelvinmo/simplejwt/zipball/6e7bae88fa9ac40150df54bc0729e9d9d43097f1",
-                "reference": "6e7bae88fa9ac40150df54bc0729e9d9d43097f1",
+                "url": "https://api.github.com/repos/kelvinmo/simplejwt/zipball/bd9abf29514b0af29905d94609cbf429eaad95c1",
+                "reference": "bd9abf29514b0af29905d94609cbf429eaad95c1",
                 "shasum": ""
             },
             "require": {
@@ -530,10 +530,10 @@
             ],
             "support": {
                 "issues": "https://github.com/kelvinmo/simplejwt/issues",
-                "source": "https://github.com/kelvinmo/simplejwt/tree/v1.1.4"
+                "source": "https://github.com/kelvinmo/simplejwt/tree/v1.1.5"
             },
-            "time": "2026-11-10T09:38:40+00:00",
-            "published-time": "2026-11-10T09:38:47+00:00"
+            "time": "2026-12-02T21:31:36+00:00",
+            "published-time": "2026-12-02T21:32:58+00:00"
         },
         {
             "name": "psr/cache",

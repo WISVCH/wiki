@@ -75,16 +75,16 @@
         },
         {
             "name": "google/auth",
-            "version": "v1.55.4",
+            "version": "v1.55.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/google-auth-library-php.git",
-                "reference": "1e4e3c7dce5b907d3104731dc77f9f8392a91884"
+                "reference": "d769a11254e56198cc27c45519f83167d2bca018"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/google-auth-library-php/zipball/1e4e3c7dce5b907d3104731dc77f9f8392a91884",
-                "reference": "1e4e3c7dce5b907d3104731dc77f9f8392a91884",
+                "url": "https://api.github.com/repos/googleapis/google-auth-library-php/zipball/d769a11254e56198cc27c45519f83167d2bca018",
+                "reference": "d769a11254e56198cc27c45519f83167d2bca018",
                 "shasum": ""
             },
             "require": {
@@ -139,10 +139,10 @@
             "support": {
                 "docs": "https://cloud.google.com/php/docs/reference/auth/latest",
                 "issues": "https://github.com/googleapis/google-auth-library-php/issues",
-                "source": "https://github.com/googleapis/google-auth-library-php/tree/v1.55.4"
+                "source": "https://github.com/googleapis/google-auth-library-php/tree/v1.55.5"
             },
-            "time": "2026-12-03T00:17:29+00:00",
-            "published-time": "2026-12-03T16:36:49+00:00"
+            "time": "2026-12-07T23:48:04+00:00",
+            "published-time": "2026-12-08T00:01:08+00:00"
         },
         {
             "name": "guzzlehttp/guzzle",

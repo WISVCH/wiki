@@ -1,4 +1,4 @@
-FROM php:8.6.1-apache@sha256:9360d8e1903f49c9195c99cb0a5aa64d2e6a19e1139bc1ca0b60673f0592c603
+FROM php:8.6.1-apache@sha256:2d32fba858407e43fb6693f2c90054dede2f4277c74380910c4482f4091491ac
 LABEL stage=builder
 
 COPY src/000-default.conf /etc/apache2/sites-available/000-default.conf
